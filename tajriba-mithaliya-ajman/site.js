@@ -1,0 +1,1 @@
+(function(){var e=function(){requestAnimationFrame(function(){requestAnimationFrame(function(){document.documentElement.classList.add("is-loaded")})})};document.readyState==="loading"?document.addEventListener("DOMContentLoaded",e):e()})();

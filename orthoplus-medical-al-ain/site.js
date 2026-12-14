@@ -1,0 +1,1 @@
+(function(){var r=document.querySelector("[data-hdr]");if(!r)return;var s=!1;function n(){var e=window.scrollY>8;e!==s&&(s=e,r.classList.toggle("is-scrolled",e))}window.addEventListener("scroll",n,{passive:!0}),n()})();

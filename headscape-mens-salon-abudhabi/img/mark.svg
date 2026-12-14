@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<!-- Crown-and-comb mark redrawn from Headscape's own logo (Facebook cover), for the concept only -->
+<symbol id="m" viewBox="0 0 64 64">
+  <g fill="currentColor">
+    <circle cx="32" cy="6.5" r="3.2"/><circle cx="9" cy="14" r="2.6"/><circle cx="55" cy="14" r="2.6"/>
+    <path d="M9.5 17 L19 30 L32 10 L45 30 L54.5 17 L53 37 H11 Z"/>
+  </g>
+  <g fill="var(--comb,#7d8d96)">
+    <rect x="11" y="40" width="42" height="6" rx="2"/>
+    <path d="M13 46h3v12a1.5 1.5 0 0 1-3 0zM18.5 46h3v12a1.5 1.5 0 0 1-3 0zM24 46h3v12a1.5 1.5 0 0 1-3 0zM29.5 46h3v12a1.5 1.5 0 0 1-3 0zM35 46h3v12a1.5 1.5 0 0 1-3 0zM40.5 46h3v12a1.5 1.5 0 0 1-3 0zM46 46h3v12a1.5 1.5 0 0 1-3 0z"/>
+  </g>
+</symbol>
+<use href="#m" color="#1d3641"/>
+</svg>

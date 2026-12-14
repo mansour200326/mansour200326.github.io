@@ -1,0 +1,1 @@
+(function(){var t=document.querySelector(".hd");if(t){var n=function(){t.classList.toggle("is-scrolled",scrollY>8)};n(),addEventListener("scroll",n,{passive:!0})}var e=document.querySelector(".menu-btn"),r=document.getElementById("mnav");e&&r&&e.addEventListener("click",function(){var s=r.classList.toggle("is-open");e.setAttribute("aria-expanded",s)})})();

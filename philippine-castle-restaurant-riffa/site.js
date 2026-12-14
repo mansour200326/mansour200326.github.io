@@ -1,0 +1,1 @@
+(function(){var e=document.querySelector("[data-open]");if(e){var t=new Date,n=(t.getUTCHours()+3)%24;n>=10?e.textContent="Open now, until 12 midnight":(e.textContent="Closed now, opens 10 am",e.classList.add("closed"))}})();

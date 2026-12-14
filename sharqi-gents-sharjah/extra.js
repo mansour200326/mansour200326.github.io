@@ -1,0 +1,1 @@
+(function(){var t=document.querySelector("[data-hd]");if(!t||t.getAttribute("data-hd")==="solid")return;var r=0;function s(){var e=scrollY>40;e!==r&&(r=e,t.classList.toggle("is-solid",e))}addEventListener("scroll",s,{passive:!0}),s()})();

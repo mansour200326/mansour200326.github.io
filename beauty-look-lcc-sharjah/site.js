@@ -1,0 +1,1 @@
+(function(){var n=document.querySelector(".hd:not(.hd--page)");if(!n)return;var o=!1;function s(){var e=window.scrollY>60;e!==o&&(o=e,n.classList.toggle("is-solid",e))}s(),window.addEventListener("scroll",s,{passive:!0})})();

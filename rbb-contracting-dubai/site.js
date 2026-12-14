@@ -1,0 +1,1 @@
+(function(){var t=document.querySelectorAll("[data-clock]");if(!t.length)return;var n=document.documentElement.lang==="ar";function e(){var a=new Intl.DateTimeFormat(n?"ar-AE-u-nu-latn":"en-GB",{timeZone:"Asia/Dubai",hour:"2-digit",minute:"2-digit",hour12:!1}).format(new Date);t.forEach(function(r){r.textContent=a})}e(),setInterval(e,15e3)})();

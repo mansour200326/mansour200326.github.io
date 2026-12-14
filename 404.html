@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Websmith preview</title>
+<script>
+/* Websmith previews 404 router (see /workspace/projects/leads/PREVIEWS-HOSTING.md).
+   /<slug>/... or /<shard>/<slug>/... that no longer exists:
+   - kept preview (keep.json) -> its permanent URL
+   - otherwise -> /expired/?p=<slug> */
+(function(){
+  var segs = location.pathname.split('/').filter(Boolean);
+  var shard = segs.length && /^\d{4}-\d{2}(-\d+)?$/.test(segs[0]);
+  var slug = shard ? (segs[1] || '') : (segs[0] || '');
+  if (!slug || slug === 'expired' || /\.[a-z0-9]{2,5}$/i.test(slug)) { document.documentElement.className = 'nf'; return; }
+  var rest = segs.slice(shard ? 2 : 1).join('/');
+  function go(u){ location.replace(u + location.search + location.hash); }
+  var x = new XMLHttpRequest();
+  x.open('GET', '/keep.json?v=' + Date.now(), true);
+  x.onload = function(){
+    try { var k = JSON.parse(x.responseText)[slug]; } catch(e) { k = null; }
+    if (k && location.pathname.indexOf(k) !== 0) return go(k + rest);
+    go('/expired/?p=' + encodeURIComponent(slug));
+  };
+  x.onerror = function(){ go('/expired/?p=' + encodeURIComponent(slug)); };
+  x.send();
+})();
+</script>
+<style>body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#F6F4EF;color:#141416}.w{max-width:520px;margin:20vh auto;padding:0 24px}a{color:#0097a7}</style>
+</head><body><div class="w"><p>Page not found.</p><p><a href="https://websmith.ae/">websmith.ae</a></p></div></body></html>

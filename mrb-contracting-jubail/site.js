@@ -1,0 +1,1 @@
+(function(){var r=document.querySelector(".hd");if(r){var n=!1;addEventListener("scroll",function(){var e=scrollY>8;e!==n&&(n=e,r.style.boxShadow=e?"0 10px 30px -18px rgba(13,22,32,.35)":"")},{passive:!0})}})();

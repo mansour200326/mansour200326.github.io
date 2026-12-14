@@ -1,0 +1,1 @@
+(function(){var s=document.querySelector("[data-hdr]");if(!s||s.classList.contains("hdr--solid"))return;var n=!1;function o(){var i=window.scrollY>60;i!==n&&(n=i,s.classList.toggle("is-solid",i))}window.addEventListener("scroll",o,{passive:!0}),o()})();

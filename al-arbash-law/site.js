@@ -1,0 +1,1 @@
+(function(){var t=document.querySelector("[data-kw-time]");if(!t)return;var n=document.documentElement.lang==="ar",a=new Intl.DateTimeFormat(n?"ar-KW-u-nu-latn":"en-GB",{timeZone:"Asia/Kuwait",hour:"2-digit",minute:"2-digit",hour12:!1});function e(){t.textContent=a.format(new Date)}e(),setInterval(e,15e3)})();

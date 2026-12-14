@@ -1,0 +1,1 @@
+(function(){var a=document.querySelectorAll("[data-open]");if(a.length){var n=new Date,t=new Date(n.getTime()+n.getTimezoneOffset()*6e4+4*36e5),o=t.getDay(),r=t.getHours()*60+t.getMinutes(),s=o!==5&&r>=540&&r<1260;a.forEach(function(e){e.querySelector("span").textContent=s?e.dataset.yes:e.dataset.no,s||e.classList.add("shut"),e.hidden=!1})}})();

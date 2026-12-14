@@ -1,0 +1,1 @@
+(function(){for(var t=document.querySelectorAll("[data-year]"),e=0;e<t.length;e++)t[e].textContent=new Date().getFullYear();var n=document.querySelector(".hd");if(!n)return;var o=!1;function a(){var r=window.scrollY>8;r!==o&&(o=r,n.style.boxShadow=r?"0 8px 24px -18px rgba(15,29,43,.55)":"none")}window.addEventListener("scroll",a,{passive:!0}),a()})();
